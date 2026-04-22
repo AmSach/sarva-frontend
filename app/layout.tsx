@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "../styles/globals.css";
 
 export const metadata: Metadata = {
-  title: "ComputePool — Decentralized Compute Grid",
+  title: "Sarva — Decentralized Compute Grid",
   description: "Share compute, earn credits, unlock unlimited power",
 };
 
